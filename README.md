@@ -126,6 +126,19 @@ All features contribute equally
 
 Distance-based clustering works correctly
 
+🧹 Dimensionality Reduction using PCA
+
+Due to the high dimensionality introduced by one-hot encoding of categorical variables (132 features),
+Principal Component Analysis (PCA) was applied to reduce dimensionality while preserving 95% of the variance.
+
+PCA helped in:
+- Reducing noise and redundancy
+- Improving K-Means clustering performance
+- Enabling 2D and 3D visualization of clusters
+- Enhancing interpretability of behavioral patterns
+
+The reduced feature space was then used for final clustering and evaluation.
+
 🤖 Clustering Method
 Algorithm Used
 
